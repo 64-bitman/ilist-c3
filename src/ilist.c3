@@ -118,6 +118,8 @@ macro start(next)
  @param [&inout] next : "Pointer to element (not list link!)"
  @param [&inout] head : "Pointer to head of list (not the element!)"
  @param #field : "Name of field for list link"
+ @return "Pointer to element "
+ @return? END_OF_LIST
 *>
 macro @next(next, head, #field)
 {
