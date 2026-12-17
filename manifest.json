@@ -1,0 +1,5 @@
+{
+  "version" : "0.1.0",
+  "provides" : "ilist",
+  "sources" : [ "src/ilist.c3" ]
+}
